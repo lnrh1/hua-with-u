@@ -1,12 +1,24 @@
 /* 追番 · 追剧数据 —— 由 tools/update-bangumi.mjs 自动生成，请勿手改
- * 生成时间：2026-11-28T09:55:30.175Z
+ * 生成时间：2026-11-29T09:58:12.038Z
  * 共 9 条（番剧 3，
  *   影视 6）
  */
 window.__BANGUMI__ = {
  "mid": "3546386161207782",
- "updated": "2026-11-28T09:55:30.175Z",
+ "updated": "2026-11-29T09:58:12.038Z",
  "items": [
+  {
+   "title": "魔女之旅",
+   "group": "番剧",
+   "kind": "番剧",
+   "cover": "https://i0.hdslb.com/bfs/bangumi/image/09533e0b510630235326a818adabb6c64c1abce2.png",
+   "url": "https://www.bilibili.com/bangumi/play/ss34412",
+   "status": "在看",
+   "ep": "全12话",
+   "score": 9.7,
+   "badge": "大会员",
+   "summary": "某个地方有一位旅人，她的名字是伊蕾娜。 是一位年纪轻轻就成了魔法使中最上位「魔女」的天才。 因为向往着幼时读过的旅行故事"
+  },
   {
    "title": "不时用俄语小声说真心话的邻桌艾莉同学",
    "group": "番剧",
@@ -30,18 +42,6 @@ window.__BANGUMI__ = {
    "score": 9.9,
    "badge": "大会员",
    "summary": "寿命逾千年的魔法使芙莉莲，以曾经共同战胜魔王的勇者辛美尔之死为契机，踏上了了解人类的旅途。 邂逅了同属勇者小队的僧侣海塔"
-  },
-  {
-   "title": "魔女之旅",
-   "group": "番剧",
-   "kind": "番剧",
-   "cover": "https://i0.hdslb.com/bfs/bangumi/image/09533e0b510630235326a818adabb6c64c1abce2.png",
-   "url": "https://www.bilibili.com/bangumi/play/ss34412",
-   "status": "在看",
-   "ep": "全12话",
-   "score": 9.7,
-   "badge": "大会员",
-   "summary": "某个地方有一位旅人，她的名字是伊蕾娜。 是一位年纪轻轻就成了魔法使中最上位「魔女」的天才。 因为向往着幼时读过的旅行故事"
   },
   {
    "title": "马达加斯加的企鹅",
