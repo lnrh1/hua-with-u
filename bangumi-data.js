@@ -1,12 +1,24 @@
 /* 追番 · 追剧数据 —— 由 tools/update-bangumi.mjs 自动生成，请勿手改
- * 生成时间：2026-12-08T12:55:56.924Z
+ * 生成时间：2026-12-09T14:26:49.033Z
  * 共 9 条（番剧 3，
  *   影视 6）
  */
 window.__BANGUMI__ = {
  "mid": "3546386161207782",
- "updated": "2026-12-08T12:55:56.924Z",
+ "updated": "2026-12-09T14:26:49.033Z",
  "items": [
+  {
+   "title": "葬送的芙莉莲",
+   "group": "番剧",
+   "kind": "番剧",
+   "cover": "https://i0.hdslb.com/bfs/bangumi/image/f3ebb500b701a387f5abde67516c5c96bbd2faff.png",
+   "url": "https://www.bilibili.com/bangumi/play/ss46089",
+   "status": "在看",
+   "ep": "全28话",
+   "score": 9.9,
+   "badge": "大会员",
+   "summary": "寿命逾千年的魔法使芙莉莲，以曾经共同战胜魔王的勇者辛美尔之死为契机，踏上了了解人类的旅途。 邂逅了同属勇者小队的僧侣海塔"
+  },
   {
    "title": "魔女之旅",
    "group": "番剧",
@@ -30,18 +42,6 @@ window.__BANGUMI__ = {
    "score": 7.9,
    "badge": "独家",
    "summary": "坐在久世政近邻桌的艾莉同学，看政近的目光总是很冷淡。 然而她又时不时地用俄语向他表露心意…… 而这些话语从未被政近错过。"
-  },
-  {
-   "title": "葬送的芙莉莲",
-   "group": "番剧",
-   "kind": "番剧",
-   "cover": "https://i0.hdslb.com/bfs/bangumi/image/f3ebb500b701a387f5abde67516c5c96bbd2faff.png",
-   "url": "https://www.bilibili.com/bangumi/play/ss46089",
-   "status": "在看",
-   "ep": "全28话",
-   "score": 9.9,
-   "badge": "大会员",
-   "summary": "寿命逾千年的魔法使芙莉莲，以曾经共同战胜魔王的勇者辛美尔之死为契机，踏上了了解人类的旅途。 邂逅了同属勇者小队的僧侣海塔"
   },
   {
    "title": "马达加斯加的企鹅",
